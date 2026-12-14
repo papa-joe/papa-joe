@@ -5,7 +5,7 @@ Laravel · Vue · React · Next.js · Flutter · Node.js · AWS · Docker
 8 years building and shipping web and mobile products for teams and clients in Europe and North America.
 
 ### 🧭 About me
-I'm a full-stack engineer who likes owning a product from database and API design through to the UI and deployment. Most recently I built a fitness assessment app for professional trainers, along with the admin dashboard that runs it. I work best on teams that value pragmatism and shipping.
+I'm a full-stack engineer who likes owning a product from database and API design through to the UI and deployment. Most recently I built a fitness assessment app for professional trainers, along with the admin dashboard that runs it. I work best on teams that value practical solutions and shipping.
 
 **Open to full-time remote roles.**
 
