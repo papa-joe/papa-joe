@@ -15,11 +15,5 @@ I'm a full-stack engineer who likes owning a product from database and API desig
 **Data:** `MySQL` · `PostgreSQL` · `MongoDB` · `SQLite`
 **AI-assisted engineering:** `Claude` · `OpenCode` · `OpenAI API` · AI-first development. I own everything I ship, and every change is reviewed and tested before release.
 
-### ⚡ Selected work
-- Delivered 15+ client projects end to end, from architecture to APIs to frontend
-- Forked, extended and published a Laravel package to GitHub when an upstream library fell short
-- Built real-time human motion tracking with TensorFlow.js for a mobile fitness app
-- Traced and fixed a SvelteKit rendering bug that was crashing the app for all iOS users
-
 ### 📫 Reach me
 oviecovie@gmail.com · [Portfolio](https://akpome.com/)
