@@ -13,7 +13,7 @@ I'm a full-stack engineer who likes owning a product from database and API desig
 **Languages & Frameworks:** `PHP (Laravel)` · `JavaScript / TypeScript` · `Vue.js` · `React` · `Next.js` · `Node.js` · `Flutter / Dart` · `Python (Django)`
 **Cloud & DevOps:** `AWS` · `Docker` · `Git`
 **Data:** `MySQL` · `PostgreSQL` · `MongoDB` · `SQLite`
-**AI-assisted engineering:** `[your tools]` · AI-assisted coding with manual review and testing
+**AI-assisted engineering:** `Claude` · `OpenCode` · `OpenAI API` · AI-first development. I own everything I ship, and every change is reviewed and tested before release.
 
 ### ⚡ Selected work
 - Delivered 15+ client projects end to end, from architecture to APIs to frontend
